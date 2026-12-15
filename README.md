@@ -340,4 +340,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0005-longest-palindromic-substring) |
+## Database
+|  |
+| ------- |
+| [1211-queries-quality-and-percentage](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1211-queries-quality-and-percentage) |
 <!---LeetCode Topics End-->
