@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0836-rectangle-overlap) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2409-count-days-spent-together](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2409-count-days-spent-together) |
+| [3280-convert-date-to-binary](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3280-convert-date-to-binary) |
 | [3360-stone-removal-game](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3536-maximum-product-of-two-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1946-largest-number-after-mutating-substring](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1946-largest-number-after-mutating-substring) |
 | [2409-count-days-spent-together](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2409-count-days-spent-together) |
+| [3280-convert-date-to-binary](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3280-convert-date-to-binary) |
 ## Bit Manipulation
 |  |
 | ------- |
