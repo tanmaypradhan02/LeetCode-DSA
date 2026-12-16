@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0118-pascals-triangle](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0118-pascals-triangle) |
 | [0678-valid-parenthesis-string](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0678-valid-parenthesis-string) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
