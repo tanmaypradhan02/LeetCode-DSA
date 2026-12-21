@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1844-replace-all-digits-with-characters](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1946-largest-number-after-mutating-substring](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1946-largest-number-after-mutating-substring) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2409-count-days-spent-together](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2409-count-days-spent-together) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3280-convert-date-to-binary](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3280-convert-date-to-binary) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0118-pascals-triangle) |
 | [0678-valid-parenthesis-string](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0678-valid-parenthesis-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
