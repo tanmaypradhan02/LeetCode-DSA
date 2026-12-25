@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0836-rectangle-overlap) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2409-count-days-spent-together](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2409-count-days-spent-together) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Simulation
 |  |
@@ -327,12 +329,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
