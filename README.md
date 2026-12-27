@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3536-maximum-product-of-two-digits](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3536-maximum-product-of-two-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3280-convert-date-to-binary](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3280-convert-date-to-binary) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
