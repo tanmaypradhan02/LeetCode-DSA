@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -376,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3719-longest-balanced-subarray-i](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3719-longest-balanced-subarray-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Manacher
 |  |
 | ------- |
