@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1844-replace-all-digits-with-characters](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1946-largest-number-after-mutating-substring](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1946-largest-number-after-mutating-substring) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2409-count-days-spent-together](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2409-count-days-spent-together) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1946-largest-number-after-mutating-substring](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1946-largest-number-after-mutating-substring) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2104-sum-of-subarray-ranges) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [1189-maximum-number-of-balloons](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1189-maximum-number-of-balloons) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
@@ -176,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1189-maximum-number-of-balloons) |
 | [1267-count-servers-that-communicate](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1267-count-servers-that-communicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3085-minimum-deletions-to-make-string-k-special](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3085-minimum-deletions-to-make-string-k-special) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
