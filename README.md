@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0709-to-lower-case) |
 | [1189-maximum-number-of-balloons](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1946-largest-number-after-mutating-substring](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1946-largest-number-after-mutating-substring) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [1189-maximum-number-of-balloons](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/tanmaypradhan02/LeetCode-DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
